@@ -10,7 +10,13 @@
 ![Views](https://komarev.com/ghpvc/?username=bernardo31p&label=Views&color=brightgreen&style=flat-square)
 
 # GitHub Stats
-![GitHub Stats](https://gh-readme-profile.vercel.app/api?username=bernardo31p&theme=dark&hide_border=true)
+<!--![GitHub Stats Overview](https://gh-readme-profile.vercel.app/api?username=bernardo31p&theme=dark&hide_border=true)-->
+
+![Contributions](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bernardo31p&theme=dark)
+![Repo Languages](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bernardo31p&theme=dark)
+![Commit Languages](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bernardo31p&theme=dark)
+![Stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=bernardo31p&theme=dark)
+![Commits](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bernardo31p&theme=dark&utcOffset=8)
 
 # Technologies and Languages
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
