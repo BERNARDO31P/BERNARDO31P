@@ -16,7 +16,7 @@
 ![Repo Languages](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bernardo31p&theme=dark)
 ![Commit Languages](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bernardo31p&theme=dark)
 ![Stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=bernardo31p&theme=dark)
-![Commits](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bernardo31p&theme=dark&utcOffset=8)
+![Commits](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bernardo31p&theme=dark&utcOffset=1)
 
 # Technologies and Languages
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
